@@ -467,4 +467,8 @@ On a fork, enable it under **Settings → Pages → Build and deployment → Sou
 
 ## License
 
-GPLv3
+KonvertToPOJ is licensed under the **Apache License, Version 2.0**. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Copyright © 2026 Ngô͘ Hê-bí.
+
+Earlier revisions were released under GPL-3.0; from this change on, all code is Apache-2.0.
